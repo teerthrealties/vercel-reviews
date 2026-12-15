@@ -1,0 +1,99 @@
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../fonts/cormorant-garamond.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --paper: #f7f8fa;
+  --surface: #e8ecef;
+  --ink: #18202b;
+  --muted: #5d6672;
+  --accent: #7c2438;
+  --accent-ink: #ffffff;
+  --line: #cbd1d8;
+  --focus: #155fbe;
+  --success: #286044;
+  --danger: #9e2638;
+  --display: "Cormorant Garamond", Georgia, serif;
+  --body: "Cormorant Garamond", Georgia, serif;
+  --container: 78rem;
+  --radius: 0;
+}
+
+body { font-size: clamp(1.02rem, .97rem + .18vw, 1.16rem); }
+.brand { letter-spacing: -.01em; }
+.hero { min-height: 48rem; }
+.hero::after { background: linear-gradient(90deg, rgba(12,17,25,.88), rgba(12,17,25,.42) 58%, rgba(12,17,25,.12)); }
+.hero-content { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(17rem, .75fr); column-gap: clamp(2rem, 8vw, 8rem); align-items: end; }
+.hero h1 { grid-column: 1 / -1; max-width: 13ch; font-weight: 400; font-style: italic; }
+.hero-lead { margin-top: 0; padding-left: clamp(0rem, 4vw, 4rem); border-left: 1px solid rgba(255,255,255,.5); }
+.hero-actions { grid-column: 2; margin-top: 0; }
+.section-head { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.section-head .section-title { grid-column: 1 / 8; }
+.section-head .section-intro { grid-column: 9 / -1; padding-top: .4rem; }
+.section-title { font-weight: 450; font-style: italic; }
+.kicker { color: var(--accent); font-style: italic; font-weight: 650; }
+.review-ledger { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(17rem, .75fr); gap: clamp(2rem, 7vw, 7rem); }
+.review-ledger > aside { align-self: start; padding: 1.5rem; border: 1px solid var(--line); background: rgba(255,255,255,.38); }
+.review-ledger h3 { font-size: var(--step-2); font-weight: 500; }
+.review-ledger p { margin-top: 1rem; color: var(--muted); }
+.review-points { list-style: none; margin-top: 2rem; border-top: 1px solid var(--line); }
+.review-points li { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
+.review-points strong { font-size: .78rem; letter-spacing: .04em; }
+.review-points span { color: var(--muted); }
+.review-pull { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+.review-pull blockquote { grid-column: 1 / 9; font-size: var(--step-3); font-weight: 450; }
+.review-pull figcaption { grid-column: 10 / -1; padding-top: .8rem; }
+.review-pull .quote { border: 0; padding: 0; }
+.review-pull .quote blockquote { font-size: inherit; line-height: 1.1; }
+.review-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.review-facts > div { padding: 1.4rem; background: var(--paper); }
+.review-facts strong { display: block; font-family: var(--display); font-size: var(--step-2); }
+.review-facts span { color: var(--muted); font-size: .82rem; }
+.hero-content { display: block; }
+.hero h1 { max-width: 16ch; }
+.hero-lead { max-width: 42rem; margin-top: 1.5rem; padding-left: 1.25rem; border-left: 1px solid rgba(255,255,255,.5); }
+.hero-actions { margin-top: 2rem; }
+.review-scorecard { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--line); }
+.review-scorecard article { position: relative; padding: 1.6rem 1.25rem 1.8rem 0; border-right: 1px solid var(--line); }
+.review-scorecard article:not(:first-child) { padding-left: 1.25rem; }
+.review-scorecard article:last-child { border-right: 0; }
+.review-scorecard span { color: var(--accent); font-family: var(--display); font-size: var(--step-1); }
+.review-scorecard h3 { margin-top: 1.5rem; font-size: var(--step-1); }
+.review-scorecard p { margin-top: .6rem; color: var(--muted); }
+.review-lens-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: color-mix(in srgb, var(--paper) 22%, transparent); }
+.review-lens-grid article { min-height: 25rem; padding: clamp(1.5rem, 3vw, 2.6rem); background: var(--ink); display: flex; flex-direction: column; }
+.review-lens-grid .lens-place { color: color-mix(in srgb, var(--paper) 58%, transparent); font-size: .78rem; }
+.review-lens-grid h3 { margin-top: 3rem; font-size: var(--step-2); }
+.review-lens-grid strong { display: block; margin-top: .7rem; color: var(--accent); font-family: var(--display); font-size: var(--step-2); font-weight: 500; }
+.review-lens-grid p:last-child { margin-top: auto; padding-top: 2rem; color: color-mix(in srgb, var(--paper) 68%, transparent); }
+.review-questions { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); list-style: none; border-block: 1px solid var(--line); }
+.review-questions li { padding: 1.4rem 1rem 1.6rem 0; border-right: 1px solid var(--line); }
+.review-questions li:not(:first-child) { padding-left: 1rem; }
+.review-questions li:last-child { border-right: 0; }
+.review-questions span { color: var(--accent); font-family: var(--display); font-size: var(--step-1); font-style: italic; }
+.review-questions p { margin-top: 1.2rem; color: var(--muted); }
+.form-shell { grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr); }
+.enquiry-form { padding: clamp(1.5rem, 4vw, 3.25rem); border: 1px solid var(--line); background: rgba(255,255,255,.52); }
+.form-success { border-radius: 50% 50% 0 50%; text-align: center; }
+.form-success h3 { font-style: italic; font-weight: 500; }
+
+@media (max-width: 1000px) {
+  .review-scorecard, .review-questions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .review-scorecard article:nth-child(2), .review-questions li:nth-child(2) { border-right: 0; }
+  .review-scorecard article:nth-child(-n+2), .review-questions li:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+}
+
+@media (max-width: 800px) {
+  .hero-content, .review-ledger { grid-template-columns: 1fr; }
+  .hero h1, .hero-lead, .hero-actions { grid-column: 1; }
+  .hero-lead { margin-top: 1rem; padding-left: 1rem; }
+  .hero-actions { margin-top: 1.5rem; }
+  .section-head .section-title, .section-head .section-intro { grid-column: 1 / -1; }
+  .review-pull blockquote, .review-pull figcaption { grid-column: 1 / -1; }
+  .review-facts, .review-lens-grid { grid-template-columns: 1fr; }
+  .review-lens-grid article { min-height: 19rem; }
+}
