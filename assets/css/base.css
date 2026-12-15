@@ -403,3 +403,51 @@
   .parallax { transform: none; }
   .magnetic { transform: none; }
 }
+
+
+
+
+/* Paragraph */
+#developer-record .is-visible .section-intro{
+	text-align: left;
+	line-height: 1.5em;
+	text-decoration: none;
+	left: -800px;
+	position: relative;
+}
+
+/* Paragraph */
+#portfolio .is-visible .section-intro{
+	left: -800px;
+	position: relative;
+}
+
+/* Paragraph */
+#customer-note .is-visible .section-intro{
+	left: -800px;
+	position: relative;
+}
+
+/* Paragraph */
+#evidence-map .is-visible .section-intro{
+	left: -800px;
+	position: relative;
+}
+
+/* Paragraph */
+#project-lens .is-visible .section-intro{
+	left: -800px;
+	position: relative;
+}
+
+/* Paragraph */
+#review-checklist .section-intro{
+	left: -800px;
+	position: relative;
+}
+
+/* Marquee item */
+.marquee-track .marquee-item{
+	line-height: 1.6em;
+	position: static;
+}
